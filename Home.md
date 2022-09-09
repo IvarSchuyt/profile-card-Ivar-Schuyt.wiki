@@ -11,4 +11,8 @@
 
 # 8-9-22
 
-van 9:30 tot 13:00 css battle gespeeld. CSS nu veel meer onder de knie. Doel volgende les: nieuwe kennis CSS toe gaan passen op mijn visitekaartje.
+Van 9:30 tot 13:00 css battle gespeeld. CSS nu veel meer onder de knie. Doel volgende les: nieuwe kennis CSS toe gaan passen op mijn visitekaartje.
+
+# 9-9-22
+
+Ik heb de afgelopen week vooral bezig gehouden met de opdrachten en het oriënteren op het gebied van HTML en CSS. Ik startte met het voorbeeldkaartje en begon sommige details aan te passen. Uiteindelijk heb ik het kaartje gepersonaliseerd en heb ik een hoop nieuwe dingen geleerd. 
