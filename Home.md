@@ -1,4 +1,4 @@
-# 7-9-22
+# Visuele hiërarchie
 
 ### 8 schetsen:
 ![image3](https://user-images.githubusercontent.com/112855849/188860793-b7a06acd-1684-4cb8-b02e-760a8fb028fe.jpeg)
@@ -13,6 +13,6 @@
 
 Van 9:30 tot 13:00 css battle gespeeld. CSS nu veel meer onder de knie. Doel volgende les: nieuwe kennis CSS toe gaan passen op mijn visitekaartje.
 
-# 9-9-22
+# CSS-basics
 
 Ik heb de afgelopen week vooral bezig gehouden met de opdrachten en het oriënteren op het gebied van HTML en CSS. Ik startte met het voorbeeldkaartje en begon sommige details aan te passen. Uiteindelijk heb ik het kaartje gepersonaliseerd en heb ik een hoop nieuwe dingen geleerd. 
